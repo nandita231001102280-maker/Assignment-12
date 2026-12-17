@@ -1,0 +1,10 @@
+body { margin: 0; font-family: "Trebuchet MS", sans-serif; background: #f7f9fb; color: #172a3a; line-height: 1.7; }
+main { max-width: 1000px; margin: auto; padding: 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+input, select, textarea, button { font: inherit; padding: 0.3rem 0.6rem; margin: 0.25rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+article { background: #fff; border: 1px solid #d5dde5; border-radius: 8px; padding: 1rem; margin: 0.5rem 0; }
+img { display: block; width: 100%; height: 160px; object-fit: contain; }
+form { display: grid; max-width: 400px; }
+.error { color: #b00020; }
+.success { color: #1b6e3c; }
